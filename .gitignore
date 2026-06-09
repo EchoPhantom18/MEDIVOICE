@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+backend/medivoice.db
+
+# Node
+node_modules/
+dist/
+
+# Local env
+.env
+frontend/.env
+backend/.env
+*.log
+*.err
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
