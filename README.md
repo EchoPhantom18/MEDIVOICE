@@ -4,6 +4,12 @@
 
 MediVoice transforms scattered patient treatment discussions into structured, easy-to-understand healthcare insights using AI and NLP.
 
+## 🌐 Live Demo
+
+🚀 Try MediVoice here:
+
+[MEDIVOICE](https://medivoice-tahs.onrender.com/)
+
 ## ✨ Features
 
 - 🔍 Disease & Treatment Search
