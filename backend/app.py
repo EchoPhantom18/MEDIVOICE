@@ -5,6 +5,16 @@ from dotenv import load_dotenv
 from flask import Flask, jsonify, request
 from flask_cors import CORS
 
+app = Flask(__name__)
+
+CORS(
+    app,
+    origins=[
+        "http://localhost:5173",
+        "https://medivoice-tahs.onrender.com"
+    ]
+)
+
 from database import (
     get_all_discussions,
     get_all_treatments,
@@ -17,8 +27,7 @@ from nlp_engine import build_comparison, build_report
 
 load_dotenv()
 
-app = Flask(__name__)
-CORS(app)
+
 
 DISEASE_TO_TREATMENT = {
     "breast cancer": "radiation therapy",
